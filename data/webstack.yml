@@ -327,6 +327,10 @@
       logo: https://api.iowen.cn/favicon/www.runoob.com.png
       title: 菜鸟编程
       url: ./redirect/?url=aHR0cHM6Ly93d3cucnVub29iLmNvbQ==
+    - description: 中文学习与创作资料目录，含 AI 与编程分类，可按主题查找资料并预览部分目录。
+      logo: https://resources.packscena.com/assets/favicon.svg
+      title: 资料星球
+      url: ./redirect/?url=aHR0cHM6Ly9yZXNvdXJjZXMucGFja3NjZW5hLmNvbS8=
 
 - taxonomy: 云计算
   icon: fas fa-cloud
